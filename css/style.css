@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: sans-serif, Arial, Helvetica;
+    background-image: url('../img/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color:rgba(26, 14, 131, 0.021);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    color: rgb(100, 118, 205);
+}
+
+header p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+header nav ul {
+    color: white;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+header nav ul li a {
+    color: rgb(142, 151, 231);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: rgb(100, 118, 205);
+    text-decoration: none;
+}
+
+main { padding: 1rem; }
+
+main h2 {
+    background-color: rgba(255, 255, 255, 0.045);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    margin-bottom: 1rem;
+    text-align: center; 
+}
+
+main h3 { 
+    background-color: rgba(255, 255, 255, 0.045);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 1rem ;
+    border-radius: 15px;
+    text-align: center; 
+}
+
+main h4 {
+    text-align: center;
+    padding: 10px;
+}
+
+main p { 
+
+    padding: 1px;
+    padding-top: 1rem;
+    border-radius: 15px;
+    margin-bottom: 1rem;
+    margin-left: 5px;
+    margin-right: 5px;
+    text-align: justify; 
+}
+
+main a {
+    color: rgb(100, 118, 205);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+main a:hover {
+    color: rgb(139, 171, 149);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    margin-bottom: 1rem;
+}
+
+img + p {
+    text-align: center;
+    font-size: 0.9rem;
+    color: white;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.045);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    margin-bottom: 1rem;
+}
+
+/* Form Section */
+main section:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+
+/* Form Container */
+#myForm {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background-color: #ffffff0f;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+/* Labels */
+#myForm label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+#myForm input {
+    width: 100%;
+    background-color: #131b5916;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Submit Button */
+#myForm button {
+    color: #ffffff;
+    width: 100%;
+    padding: 13px;
+    background-color: #244d9074;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#myForm button:hover {
+    background-color: #4e5dea;
+}
+
+.error {
+    color: red;
+    font-size: 16px;
+    margin-top: 10px;
+ }
+
+ .success {
+    color: rgb(147, 225, 147);
+    font-size: 16px;
+    margin-top: 10px;
+ }
+
+footer {
+    background-color: rgba(255, 255, 255, 0.045);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    margin-top: 2rem;
+}
+footer p { margin: 0;
+color: rgb(100, 118, 205);
+}
+
+@media screen and (max-width: 768px) {
+    body { font-size: 14px; }
+    header h1 { font-size: 1.5rem; }
+    header nav ul { gap: 0.5rem 1rem; }
+    main { padding: 0.5rem; }
+}
+
+@media screen and (max-width: 480px) {
+    header h1 { font-size: 1.2rem; }
+}
