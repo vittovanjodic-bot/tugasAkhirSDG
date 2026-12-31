@@ -6,10 +6,12 @@ isi halaman:
 -index
 berisi teks pengantar yang menjelaskan tenteang SDG tujuan 3
 yaitu Kehidupan sehat dan sejahtera .
+
 -sdgs
 berisi artikel-artikel mengenai sdg yang dipilih, link artikel mengarah langsung
 ke website bappenas.
 -kontak
+
 berisi formulir ajakan untuk berkontribusi dalam mewujudgan sdg tujuan 3.
 
 fitur:
