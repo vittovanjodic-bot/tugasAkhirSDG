@@ -2,6 +2,7 @@
 Tugas Akhir sem 1 
 Matkul Pemrograman Web
 
+ 
 isi halaman:
 -index
 berisi teks pengantar yang menjelaskan tenteang SDG tujuan 3
@@ -14,6 +15,7 @@ ke website bappenas
 -kontak
 berisi formulir ajakan untuk berkontribusi dalam mewujudgan sdg tujuan 3
 
+
 fitur:
 -klik tombol navigasi yang berada di header, ada tiga tombol
 masing-masing mengarah ke halaman berbeda
@@ -23,6 +25,7 @@ masing-masing mengarah ke halaman berbeda
 -pada halaman kontak terdapat formulir yang berisi nama dan email
 
 untuk nama tidak ada aturan khusus tapi untuk email harus ada "@" agar from dapat terkirim
+
 
 seluruh sumber di dapat langsung dari website bappenas
 
