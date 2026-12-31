@@ -10,8 +10,8 @@ yaitu Kehidupan sehat dan sejahtera .
 -sdgs
 berisi artikel-artikel mengenai sdg yang dipilih, link artikel mengarah langsung
 ke website bappenas.
--kontak
 
+-kontak
 berisi formulir ajakan untuk berkontribusi dalam mewujudgan sdg tujuan 3.
 
 fitur:
