@@ -8,7 +8,7 @@ berisi teks pengantar yang menjelaskan tenteang SDG tujuan 3
 yaitu Kehidupan sehat dan sejahtera.
 
 --sdgs
-berisi artikel-artikel mengenai sdg yang dipilih, link artikel mengarah langsung
+berisi artikel-artikel mengenai sdg yang dipilih. link artikel mengarah langsung
 ke website bappenas.
 
 --kontak
@@ -20,7 +20,7 @@ klik tombol navigasi yang berada di header, ada tiga tombol
 masing-masing mengarah ke halaman berbeda.
 pada halaman sdg terdapat artikel, klik "baca selengkapnya" untuk mengakses lebih lanjut.
 pada halaman kontak terdapat formulir yang berisi nama dan email
-untuk nama tidak ada aturan khusus tetapi untuk email harus ada "@" agar from dapat terkirim.
+untuk nama tidak ada aturan khusus, tetapi untuk email harus ada "@" agar from dapat terkirim.
 
 seluruh sumber di dapat langsung dari website bappenas
 
