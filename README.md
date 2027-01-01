@@ -22,5 +22,5 @@ pada halaman sdg terdapat artikel, klik "baca selengkapnya" untuk mengakses lebi
 pada halaman kontak terdapat formulir yang berisi nama dan email
 untuk nama tidak ada aturan khusus, tetapi untuk email harus ada "@" agar from dapat terkirim.
 
-seluruh sumber di dapat langsung dari website bappenas
+seluruh sumber diambil langsung dari website bappenas
 
