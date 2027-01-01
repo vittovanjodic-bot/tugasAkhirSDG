@@ -1,11 +1,8 @@
-# tugasAkhirSDG
-Tugas Akhir sem 1 
+# Tugas Akhir sem 1 
 Matkul Pemrograman Web
 -
--
-
 isi halaman:
-
+-
 --index
 berisi teks pengantar yang menjelaskan tenteang SDG tujuan 3
 yaitu Kehidupan sehat dan sejahtera.
@@ -16,10 +13,9 @@ ke website bappenas.
 
 --kontak
 berisi formulir ajakan untuk berkontribusi dalam mewujudkan sdg tujuan 3.
--
--
-fitur:
 
+fitur:
+-
 klik tombol navigasi yang berada di header, ada tiga tombol
 masing-masing mengarah ke halaman berbeda.
 pada halaman sdg terdapat artikel, klik "baca selengkapnya" untuk mengakses lebih lanjut.
